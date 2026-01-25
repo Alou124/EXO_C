@@ -1,25 +1,25 @@
 #include <stdio.h>
 int main(){
-int N,moy,cpt=0,i,CPT=0;
+int M,N,s=0,cpt=0,i;
+float moy;
 do{
-    printf("veuillez saisir un entier\n");
+    printf("entrez le nombre d'entier\n");
     scanf("%d",&N);
     if(N<0){
         put("erreur:l entier doit etre positif");
     }
 }while(N<0);
-////for(i=1;i<=N;i++){
-//    if(i%2==0){
-//            cpt++;
-//    }
-//}
-//for(i=1;i<=N;i++){
-//    if(i%2!=0){
-//        CPT++;
-//    }
-//}
-//moy=(cpt*100)/N;
-//printf("la moyenne des entiers paires:%d",moy);
-//printf("le nombre d entier impaires:%d",CPT);
+for(i=0;i<N;i++){
+        do{
+    puts("veuillez saisir un entier positif\n");
+    scanf("%d",&M);
+}while(M<0);
+if(M%2==0){
+    cpt++;
+    s+=M;
+}
+}
+moy=(float)(s/cpt);
+prinf("la moyenne est:%.2f",moy);
 return 0;
 }
