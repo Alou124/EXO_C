@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(){
-int M,N,s=0,cpt=0,i,cpt2==0;
+int M,N,s=0,cpt=0,i,cpt2=0,s2=0;
 float moy;
 do{
     printf("entrez le nombre d'entier\n");
@@ -24,8 +24,11 @@ prinf("la moyenne est:%.2f",moy);
 return 0;
 if(M%2!=0){
         cpt2++;
-
 }
-printf("le nombre d'entier impaire est %d ",cpt2)
+if(M<0){
+    s2+=M;
+}
+printf("le nombre d'entier impaire est %d ",cpt2);
+printf("la somme des nombres %d",s2);
 
 }
