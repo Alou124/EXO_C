@@ -1,6 +1,7 @@
 #include <stdio.h>
 int main(){
-int M,N,moy,cpt=0,i,s=0;
+int M,N,cpt=0,i,s=0,cpt_impaire=0;
+float moy;
 do{
     printf("veuillez saisir un entier\n");
     scanf("%d",&N);
@@ -17,8 +18,13 @@ for(i=1;i<=N;i++){
         s+=M;
         cpt++;
     }
+    else{
+            cpt_impaire++;
+
+    }
 }
-moy=s/cpt;
-printf("la moyenne des entiers paires sont :%d",moy);
+moy=(float)s/cpt;
+printf("la moyenne des entiers paires sont :%.2f",moy);
+printf("le nombre d'entier impaire est de :%d",cpt_impaire);
 return 0;
 }
